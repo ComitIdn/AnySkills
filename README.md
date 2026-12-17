@@ -1,4 +1,3 @@
-```markdown
 # AnySkills — Open-Source Agent Skills Repository
 
 Welcome to the official open-source content repository powering **[AnySkills](https://anyskills.io)** — the community marketplace and directory for reusable **AI Agent Skills**. This repository stores every approved [Agent Skill](https://agentskills.io/specification), its accompanying metadata records, validation schemas, and the automated security audit reports published alongside each skill.
@@ -154,5 +153,3 @@ The AnySkills marketplace catalog, schemas, and automation scripts are **MIT-lic
   <Elicitation label="Terjemahkan README ini ke Bahasa Indonesia yang profesional" query="Terjemahkan README.md AnySkills yang sudah diperbaiki tadi ke dalam Bahasa Indonesia yang natural dan profesional (atau versi dwibahasa)."/>
   <Elicitation label="Tambahkan badge GitHub (license, PRs, stars) di header" query="Tambahkan deretan badge shields.io yang relevan di bagian atas README AnySkills seperti MIT License, GitHub Stars, Issues, dan PR policy."/>
 </ElicitationsGroup>
-
-```
